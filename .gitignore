@@ -1,0 +1,15 @@
+node_modules
+.vercel
+dist
+.output
+*.log
+.DS_Store
+.grok
+artifacts
+screenshots
+/assets
+
+sprite-pack
+
+AGENTS.md
+.node_modules.lock
